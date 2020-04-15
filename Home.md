@@ -1,3 +1,5 @@
+[[https://github.com/OpenRealTimeSimulation/SolverCodegen/blob/master/ortis_logo_300dpi.png|width=300px]]
+
 # ORTiS Solver C++ Code Generation Tools
 C++ code generation tools for CPU or FPGA simulation solvers of nonlinear electrical and power electronic systems
 
